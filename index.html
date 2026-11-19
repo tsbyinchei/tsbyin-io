@@ -3,16 +3,197 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hạ tầng I/O phi thương mại và dịch vụ cấp phát tên miền phụ (subdomain) miễn phí dưới tên miền tsbyin.io.vn dành cho cộng đồng lập trình viên Việt Nam." />
+  <meta name="keywords" content="tsbyin, io.vn, free subdomain, dns, infrastructure, developer, vietnam" />
+  <meta name="author" content="TsByin" />
+  <meta name="theme-color" content="#0d1117" />
+  
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tsbyin.io.vn/" />
+  <meta property="og:title" content="tsbyin.io.vn — I/O Infrastructure & Free Subdomains" />
+  <meta property="og:description" content="Cấp phát subdomain .io.vn miễn phí và hạ tầng thử nghiệm cho sinh viên, lập trình viên." />
+  
   <title>tsbyin.io.vn — I/O Infrastructure & Free Subdomains</title>
+
   <style>
+    :root {
+      --bg-color: #0d1117;
+      --surface-color: #161b22;
+      --border-color: #30363d;
+      --text-primary: #e6edf3;
+      --text-secondary: #8b949e;
+      --accent-color: #58a6ff;
+      --status-ok: #3fb950;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: var(--font-mono);
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      color: var(--accent-color);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--status-ok);
+      background: rgba(63, 185, 80, 0.1);
+      border: 1px solid rgba(63, 185, 80, 0.3);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--status-ok);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--status-ok);
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      max-width: 650px;
+      margin-bottom: 1.25rem;
+    }
+
+    .sys-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .sys-meta span strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* Giữ chỗ cho nội dung chính */
+    .content-placeholder {
+      flex: 1;
+    }
+
+    footer {
+      margin-top: auto;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+    }
+
+    footer a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 2rem 1rem 1.5rem;
+      }
+      footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
   </style>
 </head>
 <body>
+  <main>
+    <header>
+      <div class="brand-bar">
+        <h1>tsbyin<span>.io.vn</span></h1>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span>ALL SYSTEMS OPERATIONAL</span>
+        </div>
+      </div>
+      
+      <p class="subtitle">
+        Hạ tầng I/O phi thương mại &amp; hệ thống cấp phát subdomain miễn phí (A, AAAA, CNAME, TXT) dành cho dự án cá nhân, nghiên cứu và học thuật.
+      </p>
+
+      <div class="sys-meta">
+        <span>NS: <strong>Anycast DNS</strong></span>
+        <span>DNSSEC: <strong>Enabled</strong></span>
+        <span>Region: <strong>AP-Southeast (VN)</strong></span>
+      </div>
+    </header>
+
+    <div class="content-placeholder">
+      <!-- Khu vực nội dung chính (Form đăng ký / Danh sách record / Hướng dẫn) -->
+    </div>
+
     <footer>
       <span>&copy; 2026 TsByin &bull; Non-commercial .VN Infrastructure</span>
-      <span>Abuse / Contact: <a href="mailto:admin@tsbyin.dev">contact@tsbyin.io.vn</a></span>
+      <span>Abuse / Contact: <a href="mailto:contact@tsbyin.io.vn">contact@tsbyin.io.vn</a></span>
     </footer>
   </main>
+
   <script>
   </script>
 </body>
